@@ -6,7 +6,7 @@ The evidence cited was a *Wall Street Journal* article from the same day, which 
 
 Whereas ICE saw this as a good thing, the *Wall Street Journal* article focused on how this decline harms landlords, but they both said that greater deportations were dampening housing costs, at least in some places. Is this actually the case?
 
-On the surface, it makes sense that decreased demand would have a dampening impact on housing costs, and lower housing costs has been something the Trump Administration and other proponents of similar have claimed would stem from increased deportations (Mudd, 2026; U.S. Department of Homeland Security, 2026; Vance, 2025; Vance & Walz, 2024; The White House, 2026). But conclusions that hold in a simple model do not always carry over to the actual economy (Pfleiderer, 2020).
+On the surface, it makes sense that decreased demand would have a dampening impact on housing costs, and lower housing costs has been something the Trump Administration and other proponents of similar have claimed would stem from increased deportations (Mudd, 2026; U.S. Department of Homeland Security, 2026; Vance, 2025; Vance & Walz, 2024; The White House, 2026). But conclusions that hold in a simple model do not always carry over to the actual economy (Pfleiderer, 2018).
 
 This project looks at 366 metro areas to determine how increased deportations, as well as people voluntarily leaving the U.S. after being arrested by ICE, are associated with housing costs. The [report](final_report.md) has the full write-up and references.
 
