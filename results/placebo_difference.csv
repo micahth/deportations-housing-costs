@@ -1,0 +1,37 @@
+outcome,model,spec,weighting,variable,year_to_aug_2026,year_to_aug_2024,difference,ci_low,ci_high,metros
+rent,Model 1: all departures,Income change and population,Unweighted,log_departed,-0.2048,-0.2617,0.0568,-0.1628,0.2545,364
+rent,Model 1: all departures,Income change and population,Population,log_departed,-0.7207,-0.6335,-0.0872,-0.4566,0.2862,364
+rent,Model 1: all departures,+ new construction,Unweighted,log_departed,-0.0534,-0.069,0.0156,-0.2325,0.2634,364
+rent,Model 1: all departures,+ new construction,Population,log_departed,-0.4368,-0.1924,-0.2445,-0.5523,0.1438,364
+rent,Model 1: all departures,"With construction, non-citizen share, region",Unweighted,log_departed,0.0038,0.0013,0.0025,-0.2101,0.2757,364
+rent,Model 1: all departures,"With construction, non-citizen share, region",Population,log_departed,-0.3949,-0.1749,-0.22,-0.4559,0.214,364
+rent,Model 2: removals and voluntary departures,Income change and population,Unweighted,log_removed,0.1436,0.09,0.0536,-0.2601,0.3294,364
+rent,Model 2: removals and voluntary departures,Income change and population,Unweighted,log_voluntary,-0.3059,-0.31,0.0042,-0.275,0.3094,364
+rent,Model 2: removals and voluntary departures,Income change and population,Population,log_removed,-0.4324,-0.3265,-0.1059,-0.6166,0.2115,364
+rent,Model 2: removals and voluntary departures,Income change and population,Population,log_voluntary,-0.2862,-0.2883,0.0021,-0.4729,0.649,364
+rent,Model 2: removals and voluntary departures,+ new construction,Unweighted,log_removed,0.1173,0.0592,0.058,-0.2578,0.335,364
+rent,Model 2: removals and voluntary departures,+ new construction,Unweighted,log_voluntary,-0.1555,-0.1162,-0.0393,-0.3332,0.2911,364
+rent,Model 2: removals and voluntary departures,+ new construction,Population,log_removed,-0.3613,-0.2107,-0.1506,-0.6491,0.1865,364
+rent,Model 2: removals and voluntary departures,+ new construction,Population,log_voluntary,-0.092,0.0121,-0.1041,-0.5548,0.5463,364
+rent,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Unweighted,log_removed,0.1688,0.1149,0.0539,-0.2753,0.4168,364
+rent,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Unweighted,log_voluntary,-0.1584,-0.1059,-0.0525,-0.3971,0.2704,364
+rent,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Population,log_removed,-0.2219,0.0983,-0.3203,-0.6271,0.0743,364
+rent,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Population,log_voluntary,-0.181,-0.2573,0.0764,-0.4179,0.5429,364
+home,Model 1: all departures,Income change and population,Unweighted,log_departed,-0.3414,-0.4784,0.1371,-0.1341,0.3566,364
+home,Model 1: all departures,Income change and population,Population,log_departed,-0.7856,-0.9701,0.1845,-0.2328,0.4694,364
+home,Model 1: all departures,+ new construction,Unweighted,log_departed,-0.1127,-0.2863,0.1736,-0.1086,0.3985,364
+home,Model 1: all departures,+ new construction,Population,log_departed,-0.2322,-0.4693,0.237,-0.1796,0.5424,364
+home,Model 1: all departures,"With construction, non-citizen share, region",Unweighted,log_departed,0.0212,-0.2817,0.3029,0.0252,0.5213,364
+home,Model 1: all departures,"With construction, non-citizen share, region",Population,log_departed,-0.1619,-0.3493,0.1874,-0.2116,0.6005,364
+home,Model 2: removals and voluntary departures,Income change and population,Unweighted,log_removed,0.1271,-0.1731,0.3002,-0.0804,0.7533,364
+home,Model 2: removals and voluntary departures,Income change and population,Unweighted,log_voluntary,-0.412,-0.283,-0.129,-0.5484,0.2261,364
+home,Model 2: removals and voluntary departures,Income change and population,Population,log_removed,-0.6117,-0.2697,-0.342,-0.8234,0.3544,364
+home,Model 2: removals and voluntary departures,Income change and population,Population,log_voluntary,-0.1955,-0.6415,0.446,-0.2479,0.8616,364
+home,Model 2: removals and voluntary departures,+ new construction,Unweighted,log_removed,0.0941,-0.2133,0.3074,-0.0801,0.7898,364
+home,Model 2: removals and voluntary departures,+ new construction,Unweighted,log_voluntary,-0.1864,-0.0746,-0.1117,-0.5561,0.2596,364
+home,Model 2: removals and voluntary departures,+ new construction,Population,log_removed,-0.4734,-0.1504,-0.323,-0.8106,0.4682,364
+home,Model 2: removals and voluntary departures,+ new construction,Population,log_voluntary,0.1948,-0.3077,0.5025,-0.2826,0.8981,364
+home,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Unweighted,log_removed,0.2077,-0.2819,0.4896,0.0863,1.0125,364
+home,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Unweighted,log_voluntary,-0.1742,-0.0007,-0.1735,-0.6632,0.2083,364
+home,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Population,log_removed,0.0511,-0.0154,0.0665,-0.2849,0.6653,364
+home,Model 2: removals and voluntary departures,"With construction, non-citizen share, region",Population,log_voluntary,-0.208,-0.3247,0.1166,-0.3829,0.4404,364

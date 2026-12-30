@@ -1,0 +1,113 @@
+outcome,model,check,variable,estimate,ci_low,ci_high,p,metros,r2
+rent,Model 1: all departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_departed_since_jan,-0.015,-0.2497,0.2197,0.8985,366,0.4159
+rent,Model 1: all departures,"Whole crackdown, income change and population only",log_departed_since_jan,-0.4805,-0.8396,-0.1213,0.0098,366,0.1087
+rent,Model 1: all departures,"Whole crackdown, with new construction",log_departed_since_jan,-0.1362,-0.3737,0.1014,0.255,366,0.3185
+rent,Model 1: all departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_departed_since_jan,-0.0121,-0.2229,0.1987,0.9086,366,0.2037
+rent,Model 1: all departures,Without region,log_departed,-0.0639,-0.2757,0.1478,0.547,366,0.1875
+rent,Model 1: all departures,State fixed effects,log_departed,0.0315,-0.2646,0.3276,0.8315,366,0.2769
+rent,Model 1: all departures,Without metros with fewer than 10 departures,log_departed,0.0272,-0.1962,0.2507,0.8076,347,0.2007
+rent,Model 1: all departures,Without border metros,log_departed,-0.0521,-0.2663,0.1622,0.6276,358,0.2032
+rent,Model 1: all departures,"Metros of 500,000+",log_departed,-0.366,-0.7293,-0.0026,0.0484,107,0.3611
+rent,Model 1: all departures,"Income per person change, 2024-25",log_departed,-0.0238,-0.218,0.1705,0.8068,366,0.2127
+rent,Model 1: all departures,"Median income change 2024-25, during the crackdown",log_departed,-0.0259,-0.2128,0.1609,0.7815,366,0.21
+rent,Model 1: all departures,"Five-year median income change, 2015-19 to 2020-24",log_departed,-0.0173,-0.2096,0.175,0.8573,366,0.2146
+rent,Model 1: all departures,Without the 5 largest rises and falls,log_departed,-0.0523,-0.1651,0.0605,0.356,356,0.3597
+rent,Model 1: all departures,Population-weighted,log_departed,-0.372,-0.6081,-0.1359,0.0026,366,0.3546
+rent,Model 1: all departures,"Population-weighted, no San Francisco or San Jose",log_departed,-0.1157,-0.2729,0.0416,0.1459,364,0.4412
+rent,Model 1: all departures,"Metros of 500,000+, no San Francisco or San Jose",log_departed,-0.088,-0.3427,0.1668,0.4892,105,0.4682
+rent,Model 1: all departures,Change in growth since 2024,log_departed,0.0153,-0.2216,0.2523,0.8972,366,0.0436
+rent,Model 1: all departures,"Change in growth since 2024, population-weighted",log_departed,-0.2106,-0.532,0.1107,0.194,366,0.0897
+rent,Model 1: all departures,Arrests instead of departures,log_rate,0.0038,-0.1746,0.1821,0.9665,366,0.2037
+rent,Model 1: all departures,Departures per non-citizen,log_per_noncitizen,0.0314,-0.1261,0.1889,0.6903,366,0.204
+rent,Model 2: removals and voluntary departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_removed_since_jan,0.0913,-0.3062,0.4887,0.6466,366,0.4165
+rent,Model 2: removals and voluntary departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_voluntary_since_jan,-0.1046,-0.4544,0.2452,0.5509,366,0.4165
+rent,Model 2: removals and voluntary departures,"Whole crackdown, income change and population only",log_removed_since_jan,0.0618,-0.5024,0.6261,0.8267,366,0.1178
+rent,Model 2: removals and voluntary departures,"Whole crackdown, income change and population only",log_voluntary_since_jan,-0.4854,-0.9706,-0.0003,0.0499,366,0.1178
+rent,Model 2: removals and voluntary departures,"Whole crackdown, with new construction",log_removed_since_jan,0.0589,-0.308,0.4258,0.7485,366,0.3198
+rent,Model 2: removals and voluntary departures,"Whole crackdown, with new construction",log_voluntary_since_jan,-0.1774,-0.5211,0.1664,0.3051,366,0.3198
+rent,Model 2: removals and voluntary departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_removed_since_jan,0.1419,-0.1137,0.3975,0.27,366,0.2068
+rent,Model 2: removals and voluntary departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_voluntary_since_jan,-0.1437,-0.3263,0.0388,0.1201,366,0.2068
+rent,Model 2: removals and voluntary departures,Without region,log_removed,0.1572,-0.0838,0.3981,0.1961,366,0.1934
+rent,Model 2: removals and voluntary departures,Without region,log_voluntary,-0.1961,-0.3617,-0.0306,0.0212,366,0.1934
+rent,Model 2: removals and voluntary departures,State fixed effects,log_removed,0.2725,0.0102,0.5347,0.042,366,0.2834
+rent,Model 2: removals and voluntary departures,State fixed effects,log_voluntary,-0.2329,-0.4729,0.0071,0.0569,366,0.2834
+rent,Model 2: removals and voluntary departures,Without metros with fewer than 10 departures,log_removed,0.2069,-0.0806,0.4944,0.1546,347,0.2047
+rent,Model 2: removals and voluntary departures,Without metros with fewer than 10 departures,log_voluntary,-0.1529,-0.3336,0.0277,0.0953,347,0.2047
+rent,Model 2: removals and voluntary departures,Without border metros,log_removed,0.0807,-0.1737,0.335,0.5269,358,0.2052
+rent,Model 2: removals and voluntary departures,Without border metros,log_voluntary,-0.1272,-0.294,0.0395,0.1317,358,0.2052
+rent,Model 2: removals and voluntary departures,"Metros of 500,000+",log_removed,-0.3623,-0.7708,0.0462,0.0806,107,0.3624
+rent,Model 2: removals and voluntary departures,"Metros of 500,000+",log_voluntary,0.0005,-0.4533,0.4542,0.9984,107,0.3624
+rent,Model 2: removals and voluntary departures,"Income per person change, 2024-25",log_removed,0.1364,-0.1198,0.3926,0.29,366,0.2162
+rent,Model 2: removals and voluntary departures,"Income per person change, 2024-25",log_voluntary,-0.1524,-0.3196,0.0148,0.0732,366,0.2162
+rent,Model 2: removals and voluntary departures,"Median income change 2024-25, during the crackdown",log_removed,0.1265,-0.1179,0.3708,0.3035,366,0.2132
+rent,Model 2: removals and voluntary departures,"Median income change 2024-25, during the crackdown",log_voluntary,-0.144,-0.3078,0.0198,0.0836,366,0.2132
+rent,Model 2: removals and voluntary departures,"Five-year median income change, 2015-19 to 2020-24",log_removed,0.124,-0.146,0.3941,0.3607,366,0.2173
+rent,Model 2: removals and voluntary departures,"Five-year median income change, 2015-19 to 2020-24",log_voluntary,-0.1338,-0.3033,0.0358,0.1193,366,0.2173
+rent,Model 2: removals and voluntary departures,Without the 5 largest rises and falls,log_removed,0.0402,-0.1547,0.2352,0.6803,356,0.3623
+rent,Model 2: removals and voluntary departures,Without the 5 largest rises and falls,log_voluntary,-0.095,-0.2526,0.0627,0.2319,356,0.3623
+rent,Model 2: removals and voluntary departures,Population-weighted,log_removed,-0.211,-0.4193,-0.0027,0.0472,366,0.3562
+rent,Model 2: removals and voluntary departures,Population-weighted,log_voluntary,-0.171,-0.5056,0.1636,0.3096,366,0.3562
+rent,Model 2: removals and voluntary departures,"Population-weighted, no San Francisco or San Jose",log_removed,-0.101,-0.3949,0.193,0.4934,364,0.4416
+rent,Model 2: removals and voluntary departures,"Population-weighted, no San Francisco or San Jose",log_voluntary,-0.0217,-0.2308,0.1874,0.8358,364,0.4416
+rent,Model 2: removals and voluntary departures,"Metros of 500,000+, no San Francisco or San Jose",log_removed,-0.1892,-0.6263,0.2478,0.3868,105,0.4713
+rent,Model 2: removals and voluntary departures,"Metros of 500,000+, no San Francisco or San Jose",log_voluntary,0.1085,-0.2243,0.4412,0.5138,105,0.4713
+rent,Model 2: removals and voluntary departures,Change in growth since 2024,log_removed,0.0504,-0.2961,0.3969,0.7714,366,0.0438
+rent,Model 2: removals and voluntary departures,Change in growth since 2024,log_voluntary,-0.0361,-0.3588,0.2867,0.8233,366,0.0438
+rent,Model 2: removals and voluntary departures,"Change in growth since 2024, population-weighted",log_removed,-0.3193,-0.6629,0.0243,0.0678,366,0.0936
+rent,Model 2: removals and voluntary departures,"Change in growth since 2024, population-weighted",log_voluntary,0.084,-0.4056,0.5736,0.7319,366,0.0936
+home,Model 1: all departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_departed_since_jan,0.3496,0.0896,0.6096,0.0094,366,0.695
+home,Model 1: all departures,"Whole crackdown, income change and population only",log_departed_since_jan,-0.7754,-1.5022,-0.0485,0.037,366,0.1345
+home,Model 1: all departures,"Whole crackdown, with new construction",log_departed_since_jan,-0.2494,-0.782,0.2832,0.3515,366,0.3802
+home,Model 1: all departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_departed_since_jan,0.0417,-0.1159,0.1994,0.5972,366,0.5827
+home,Model 1: all departures,Without region,log_departed,-0.0385,-0.2124,0.1355,0.659,366,0.5159
+home,Model 1: all departures,State fixed effects,log_departed,0.0359,-0.139,0.2109,0.6817,366,0.6831
+home,Model 1: all departures,Without metros with fewer than 10 departures,log_departed,0.1123,-0.1067,0.3312,0.308,347,0.5801
+home,Model 1: all departures,Without border metros,log_departed,0.0109,-0.1245,0.1463,0.8724,358,0.5891
+home,Model 1: all departures,"Metros of 500,000+",log_departed,0.1333,-0.1444,0.411,0.3377,107,0.7206
+home,Model 1: all departures,"Income per person change, 2024-25",log_departed,0.0488,-0.0997,0.1973,0.5119,366,0.5842
+home,Model 1: all departures,"Median income change 2024-25, during the crackdown",log_departed,0.0485,-0.0975,0.1946,0.5076,366,0.5852
+home,Model 1: all departures,"Five-year median income change, 2015-19 to 2020-24",log_departed,0.047,-0.1011,0.1952,0.5267,366,0.5834
+home,Model 1: all departures,Without the 5 largest rises and falls,log_departed,0.0642,-0.0699,0.1984,0.3406,356,0.5662
+home,Model 1: all departures,Population-weighted,log_departed,-0.0275,-0.1691,0.1141,0.6982,366,0.7359
+home,Model 1: all departures,"Population-weighted, no San Francisco or San Jose",log_departed,-0.0088,-0.1707,0.1531,0.9138,364,0.7442
+home,Model 1: all departures,"Metros of 500,000+, no San Francisco or San Jose",log_departed,0.1764,-0.1353,0.488,0.2595,105,0.7303
+home,Model 1: all departures,Change in growth since 2024,log_departed,0.295,0.0416,0.5484,0.0234,366,0.1711
+home,Model 1: all departures,"Change in growth since 2024, population-weighted",log_departed,0.1965,-0.227,0.6199,0.3558,366,0.2909
+home,Model 1: all departures,Arrests instead of departures,log_rate,0.0277,-0.1068,0.1622,0.6808,366,0.5824
+home,Model 1: all departures,Departures per non-citizen,log_per_noncitizen,0.068,-0.0816,0.2177,0.3655,366,0.5837
+home,Model 2: removals and voluntary departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_removed_since_jan,0.5288,-0.0515,1.1091,0.0731,366,0.6969
+home,Model 2: removals and voluntary departures,"Whole crackdown: departures since Jan 20, 2025, growth Aug 2024-Aug 2026",log_voluntary_since_jan,-0.1571,-0.6942,0.38,0.5595,366,0.6969
+home,Model 2: removals and voluntary departures,"Whole crackdown, income change and population only",log_removed_since_jan,0.2037,-0.9045,1.3119,0.7135,366,0.1535
+home,Model 2: removals and voluntary departures,"Whole crackdown, income change and population only",log_voluntary_since_jan,-0.8655,-2.0151,0.2841,0.1368,366,0.1535
+home,Model 2: removals and voluntary departures,"Whole crackdown, with new construction",log_removed_since_jan,0.1839,-0.6787,1.0466,0.6703,366,0.3842
+home,Model 2: removals and voluntary departures,"Whole crackdown, with new construction",log_voluntary_since_jan,-0.386,-1.2836,0.5116,0.3918,366,0.3842
+home,Model 2: removals and voluntary departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_removed_since_jan,0.2087,-0.0748,0.4922,0.1456,366,0.587
+home,Model 2: removals and voluntary departures,"Departures since Jan 20, 2025, growth Aug 2025-Aug 2026",log_voluntary_since_jan,-0.1563,-0.4169,0.1043,0.234,366,0.587
+home,Model 2: removals and voluntary departures,Without region,log_removed,0.2928,0.0311,0.5545,0.0291,366,0.5309
+home,Model 2: removals and voluntary departures,Without region,log_voluntary,-0.2875,-0.5248,-0.0502,0.0186,366,0.5309
+home,Model 2: removals and voluntary departures,State fixed effects,log_removed,0.2796,-0.0355,0.5948,0.0808,366,0.6898
+home,Model 2: removals and voluntary departures,State fixed effects,log_voluntary,-0.2307,-0.5268,0.0654,0.1239,366,0.6898
+home,Model 2: removals and voluntary departures,Without metros with fewer than 10 departures,log_removed,0.2671,-0.0437,0.5779,0.0905,347,0.5842
+home,Model 2: removals and voluntary departures,Without metros with fewer than 10 departures,log_voluntary,-0.1344,-0.3965,0.1276,0.3077,347,0.5842
+home,Model 2: removals and voluntary departures,Without border metros,log_removed,0.2483,0.0058,0.4908,0.045,358,0.5967
+home,Model 2: removals and voluntary departures,Without border metros,log_voluntary,-0.213,-0.4355,0.0094,0.0601,358,0.5967
+home,Model 2: removals and voluntary departures,"Metros of 500,000+",log_removed,0.2994,-0.1607,0.7595,0.1959,107,0.7245
+home,Model 2: removals and voluntary departures,"Metros of 500,000+",log_voluntary,-0.1662,-0.6627,0.3304,0.5027,107,0.7245
+home,Model 2: removals and voluntary departures,"Income per person change, 2024-25",log_removed,0.2181,-0.0255,0.4616,0.0782,366,0.5892
+home,Model 2: removals and voluntary departures,"Income per person change, 2024-25",log_voluntary,-0.1564,-0.3977,0.0849,0.1989,366,0.5892
+home,Model 2: removals and voluntary departures,"Median income change 2024-25, during the crackdown",log_removed,0.2222,-0.0245,0.4689,0.0764,366,0.5904
+home,Model 2: removals and voluntary departures,"Median income change 2024-25, during the crackdown",log_voluntary,-0.1597,-0.3975,0.0781,0.1834,366,0.5904
+home,Model 2: removals and voluntary departures,"Five-year median income change, 2015-19 to 2020-24",log_removed,0.221,-0.0255,0.4675,0.0777,366,0.5886
+home,Model 2: removals and voluntary departures,"Five-year median income change, 2015-19 to 2020-24",log_voluntary,-0.1613,-0.4064,0.0838,0.1924,366,0.5886
+home,Model 2: removals and voluntary departures,Without the 5 largest rises and falls,log_removed,0.2044,-0.0376,0.4464,0.096,356,0.5707
+home,Model 2: removals and voluntary departures,Without the 5 largest rises and falls,log_voluntary,-0.1296,-0.3533,0.0941,0.2501,356,0.5707
+home,Model 2: removals and voluntary departures,Population-weighted,log_removed,0.0687,-0.227,0.3644,0.6429,366,0.7366
+home,Model 2: removals and voluntary departures,Population-weighted,log_voluntary,-0.0991,-0.3912,0.193,0.4988,366,0.7366
+home,Model 2: removals and voluntary departures,"Population-weighted, no San Francisco or San Jose",log_removed,0.0555,-0.2378,0.3487,0.7055,364,0.7446
+home,Model 2: removals and voluntary departures,"Population-weighted, no San Francisco or San Jose",log_voluntary,-0.0674,-0.3546,0.2199,0.6397,364,0.7446
+home,Model 2: removals and voluntary departures,"Metros of 500,000+, no San Francisco or San Jose",log_removed,0.3208,-0.1526,0.7942,0.1785,105,0.7338
+home,Model 2: removals and voluntary departures,"Metros of 500,000+, no San Francisco or San Jose",log_voluntary,-0.1401,-0.6422,0.3619,0.5758,105,0.7338
+home,Model 2: removals and voluntary departures,Change in growth since 2024,log_removed,0.4834,0.0414,0.9254,0.0327,366,0.1791
+home,Model 2: removals and voluntary departures,Change in growth since 2024,log_voluntary,-0.1739,-0.6164,0.2685,0.4336,366,0.1791
+home,Model 2: removals and voluntary departures,"Change in growth since 2024, population-weighted",log_removed,0.0494,-0.3718,0.4706,0.8147,366,0.2912
+home,Model 2: removals and voluntary departures,"Change in growth since 2024, population-weighted",log_voluntary,0.1399,-0.2668,0.5467,0.4927,366,0.2912

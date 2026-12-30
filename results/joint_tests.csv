@@ -1,0 +1,9 @@
+outcome,spec,joint_p,sum,ci_low,ci_high
+rent,Income change and population,0.0026,-0.1653,-0.3349,0.0043
+rent,+ new construction,0.0831,-0.0555,-0.2078,0.0968
+rent,"+ earlier growth, non-citizen share, region (full controls)",0.2631,-0.0157,-0.2284,0.1969
+rent,Full controls with state fixed effects,0.0404,0.0395,-0.2802,0.3592
+home,Income change and population,0.0442,-0.2903,-0.5716,-0.009
+home,+ new construction,0.3822,-0.1089,-0.3296,0.1119
+home,"+ earlier growth, non-citizen share, region (full controls)",0.1942,0.0635,-0.0757,0.2027
+home,Full controls with state fixed effects,0.2141,0.0489,-0.1133,0.2112
