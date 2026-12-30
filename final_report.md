@@ -35,7 +35,7 @@ In the typical metro in the top fifth, 193 people per 100,000 residents were rem
 
 The Dallas Fed paper mentioned above estimates that unauthorized immigrant workers equal to 1% of a metro's initial employment raised rents by about 1.4% (Wilson & Zhou, 2026). Suppose that this works the same way in reverse, that everyone who left was working, and that about half of all residents have jobs. These are generous assumptions, as many of the people who left were presumably not leaseholders, or came from households that stayed. Rents in the top fifth would then have grown about 0.5 points less than rents in the bottom fifth, or roughly 0.12 points less for each doubling of the departure rate.
 
-By the same math, a 20% drop in rents across a metro would require about 7% of its residents to leave. That is roughly 36 times what the typical metro in the top fifth saw. Consequently it is to be expected that there would no dramatic impact given the actual numbers.
+By the same math, a 20% drop in rents across a metro would require about 7% of its residents to leave. That is roughly 36 times what the typical metro in the top fifth saw. Consequently it is to be expected that there would be no dramatic impact given the actual numbers.
  
 ## The Two Models
 
@@ -78,7 +78,7 @@ Every one of these was measured before 2025, and so none of them could have been
 | 4 | 86 | 2.8% | 3.6% | 4 of 73 | 1.7% |
 | 5 (highest) | 193 | 2.5% | 2.7% | 7 of 73 | 1.0% |
 
-*Note.* *Note.* Data are from U.S. Immigration and Customs Enforcement (2026a), U.S. Census Bureau (n.d.-b), and Zillow (2026a, 2026b), U.S. Census Bureau (n.d.-b), and Zillow (2026a, 2026b).
+*Note.* *Note.* Data are from U.S. Immigration and Customs Enforcement (2026a), U.S. Census Bureau (n.d.-b), and Zillow (2026a, 2026b).
 
 ### Model 1: All Departures Together
 
